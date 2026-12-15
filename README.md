@@ -1,36 +1,86 @@
-# 🌟 TodoSphere
+# TodoSphere — Task Management Application
 
-A modern, feature-rich Todo List application built with React.
+TodoSphere is a React-based productivity application designed to help users organize, manage and track their daily tasks through a clean and intuitive interface.
 
-## 🚀 Features
+# Live Demo
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://todo-sphere-e1ua.vercel.app/)
 
-- Add, edit, delete todos
-- Mark tasks as completed / pending
-- Filter todos (All / Pending / Completed)
-- Light & Dark theme toggle (saved in localStorage)
-- Persistent data using localStorage
-- Clean UI with responsive design
-- Smooth UX-focused interactions
+## Features
 
-## 🛠 Tech Stack
+- Add, edit and delete tasks
+- Mark tasks as completed or pending
+- Filter tasks by completion status
+- Light and dark themes
+- Persistent task storage using localStorage
+- Task statistics
+- Responsive user interface
+- Keyboard-friendly task creation
 
-- React (Hooks & Router)
-- JavaScript (ES6)
-- HTML5 & CSS3
-- Bootstrap
-- localStorage
+## Tech Stack
 
-## 📸 UI Highlights
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Browser localStorage
+- Vercel
 
-- Landing page with theme toggle
-- Separate pages for adding and managing todos
-- Professional card-based layout
-- Sticky footer and responsive design
+## Screenshots
 
-## ⚙️ Installation & Run Locally
+### Application Dashboard
 
-```bash
-git clone https://github.com/DivikaDhake/TodoSphere.git
-cd TodoSphere
-npm install
-npm start
+![Dark Theme](screenshots/dark-theme.png)
+
+### Add Todo
+
+![Add Todo](screenshots/add-todo.png)
+
+### Todo List
+
+![Review Todo List](screenshots/todo-review.png)
+
+## Getting Started
+
+Clone the repository:
+
+`git clone https://github.com/DivikaDhake/TodoSphere.git`
+
+Navigate to the project directory:
+
+`cd TodoSphere`
+
+Install dependencies:
+
+`npm install`
+
+Start the development server:
+
+`npm start`
+
+Open http://localhost:3000 in your browser.
+
+
+# Live Demo
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](YOUR_VERCEL_URL)
+
+## Technical Learning
+
+- Component-based React development
+- State management and event handling
+- CRUD operations on client-side data
+- Conditional rendering and task filtering
+- Persistent browser storage
+- Production deployment
+
+## Future Improvements
+
+- User authentication
+- Cloud-based task synchronization
+- Task deadlines and priorities
+- Automated testing
+
+## Developer
+
+Divika Dhake
+
+[GitHub](https://github.com/DivikaDhake)

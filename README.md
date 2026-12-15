@@ -29,15 +29,15 @@ TodoSphere is a React-based productivity application designed to help users orga
 
 ### Application Dashboard
 
-![Dark Theme](screenshots/dark-theme.png)
+![Dark Theme](screenshot/dark-theme.png)
 
 ### Add Todo
 
-![Add Todo](screenshots/add-todo.png)
+![Add Todo](screenshot/add-todo.png)
 
 ### Todo List
 
-![Review Todo List](screenshots/todo-review.png)
+![Review Todo List](screenshot/todo-review.png)
 
 ## Getting Started
 
